@@ -1,0 +1,45 @@
+.settings-panel {
+  left: 18px;
+  bottom: 78px;
+  display: grid;
+  width: min(310px, calc(100vw - 36px));
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+  transform-origin: left bottom;
+}
+
+.settings-panel:not(.is-open) {
+  display: none;
+}
+
+.setting-row {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+
+.setting-row label {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 680;
+}
+
+.setting-row input[type="range"] {
+  width: 100%;
+  accent-color: var(--rose);
+}
+
+@media (max-width: 760px) {
+  .settings-panel {
+    left: 10px;
+    bottom: 108px;
+    max-height: 48vh;
+    overflow: auto;
+  }
+}

@@ -1,0 +1,24 @@
+.export-panel {
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 760px) {
+  .export-panel {
+    right: 10px;
+    bottom: 62px;
+    max-width: calc(100vw - 20px);
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .export-panel .primary-button,
+  .export-panel .text-button {
+    min-height: 38px;
+    padding-inline: 11px;
+    font-size: 0.86rem;
+  }
+}

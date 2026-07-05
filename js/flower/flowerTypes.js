@@ -1,0 +1,122 @@
+export const FLOWER_TYPES = Object.freeze({
+  rose: {
+    label: 'Rose',
+    petalCount: 30,
+    petalLayers: 3,
+    petalCurvature: 0.86,
+    petalSize: [17, 38],
+    stemThickness: 4.8,
+    leafShape: 0.72,
+    bloomTiming: 1.12,
+    palette: ['#9f1239', '#e84f79', '#ff9ab0', '#f8c95a'],
+    bud: '#b91c4b'
+  },
+  tulip: {
+    label: 'Tulip',
+    petalCount: 8,
+    petalLayers: 2,
+    petalCurvature: 0.55,
+    petalSize: [22, 46],
+    stemThickness: 5.2,
+    leafShape: 0.9,
+    bloomTiming: 0.95,
+    palette: ['#d94662', '#fb7185', '#fecdd3', '#f7b267'],
+    bud: '#e11d48'
+  },
+  lotus: {
+    label: 'Lotus',
+    petalCount: 24,
+    petalLayers: 3,
+    petalCurvature: 0.62,
+    petalSize: [21, 42],
+    stemThickness: 4,
+    leafShape: 0.82,
+    bloomTiming: 1.06,
+    palette: ['#f0abfc', '#f9a8d4', '#fde68a', '#fef7cd'],
+    bud: '#db5ca8'
+  },
+  sunflower: {
+    label: 'Sunflower',
+    petalCount: 34,
+    petalLayers: 2,
+    petalCurvature: 0.36,
+    petalSize: [14, 44],
+    stemThickness: 5.6,
+    leafShape: 0.96,
+    bloomTiming: 0.88,
+    palette: ['#92400e', '#f59e0b', '#fde047', '#fff7ad'],
+    bud: '#8a5a22'
+  },
+  orchid: {
+    label: 'Orchid',
+    petalCount: 10,
+    petalLayers: 2,
+    petalCurvature: 0.92,
+    petalSize: [24, 52],
+    stemThickness: 3.8,
+    leafShape: 0.58,
+    bloomTiming: 1.2,
+    palette: ['#7e22ce', '#d946ef', '#f5d0fe', '#f8c95a'],
+    bud: '#a21caf'
+  },
+  cherryBlossom: {
+    label: 'Cherry Blossom',
+    petalCount: 14,
+    petalLayers: 2,
+    petalCurvature: 0.78,
+    petalSize: [18, 33],
+    stemThickness: 3.5,
+    leafShape: 0.5,
+    bloomTiming: 0.82,
+    palette: ['#f9a8d4', '#fecdd3', '#fff1f2', '#fbbf24'],
+    bud: '#f472b6'
+  },
+  daisy: {
+    label: 'Daisy',
+    petalCount: 22,
+    petalLayers: 1,
+    petalCurvature: 0.42,
+    petalSize: [13, 38],
+    stemThickness: 4.2,
+    leafShape: 0.75,
+    bloomTiming: 0.92,
+    palette: ['#f8fafc', '#e2e8f0', '#fde047', '#f59e0b'],
+    bud: '#facc15'
+  },
+  lily: {
+    label: 'Lily',
+    petalCount: 12,
+    petalLayers: 2,
+    petalCurvature: 0.7,
+    petalSize: [22, 54],
+    stemThickness: 4.4,
+    leafShape: 0.84,
+    bloomTiming: 1.08,
+    palette: ['#fb7185', '#fed7aa', '#fff7ed', '#f8c95a'],
+    bud: '#fb7185'
+  },
+  lavender: {
+    label: 'Lavender',
+    petalCount: 42,
+    petalLayers: 5,
+    petalCurvature: 0.3,
+    petalSize: [7, 17],
+    stemThickness: 3.2,
+    leafShape: 0.42,
+    bloomTiming: 1.18,
+    palette: ['#6d28d9', '#a78bfa', '#ddd6fe', '#60c488'],
+    bud: '#8b5cf6'
+  },
+  fantasy: {
+    label: 'Fantasy Flower',
+    petalCount: 28,
+    petalLayers: 3,
+    petalCurvature: 1,
+    petalSize: [18, 48],
+    stemThickness: 4.6,
+    leafShape: 0.68,
+    bloomTiming: 0.86,
+    palette: ['#5ed7c6', '#e84f79', '#f8c95a', '#c084fc'],
+    bud: '#5ed7c6'
+  }
+});

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#09070c">
+    <title>RedBloom</title>
+    <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/toolbar.css">
+    <link rel="stylesheet" href="css/flowerPicker.css">
+    <link rel="stylesheet" href="css/settings.css">
+    <link rel="stylesheet" href="css/animations.css">
+  </head>
+  <body>
+    <main class="app-shell" aria-label="RedBloom interactive garden">
+      <video id="camera" class="camera-layer" playsinline muted></video>
+      <canvas id="gardenCanvas" class="garden-layer" aria-label="Procedural flower canvas"></canvas>
+
+      <header class="top-bar">
+        <a class="brand" href="./" aria-label="RedBloom home">
+          <img src="icons/logo.svg" alt="">
+          <span>RedBloom</span>
+        </a>
+
+        <nav class="top-actions" aria-label="Garden controls">
+          <label class="select-field camera-select" for="cameraSource">
+            <span>Camera</span>
+            <select id="cameraSource">
+              <option value="">Default camera</option>
+            </select>
+          </label>
+          <label class="select-field" for="flowerType">
+            <span>Flower</span>
+            <select id="flowerType"></select>
+          </label>
+          <button id="settingsToggle" class="icon-button text-button" type="button" aria-expanded="false" aria-controls="settingsPanel">
+            Settings
+          </button>
+        </nav>
+      </header>
+
+      <aside id="settingsPanel" class="settings-panel is-open" aria-label="Bloom settings">
+        <div class="setting-row">
+          <label for="bloomSpeed">Bloom Speed</label>
+          <input id="bloomSpeed" type="range" min="0.5" max="2.5" value="1" step="0.1">
+        </div>
+        <div class="setting-row">
+          <label for="flowerScale">Flower Scale</label>
+          <input id="flowerScale" type="range" min="0.65" max="1.6" value="1" step="0.05">
+        </div>
+        <div class="setting-row">
+          <label for="glowStrength">Glow</label>
+          <input id="glowStrength" type="range" min="0" max="1.6" value="1" step="0.05">
+        </div>
+        <div class="setting-row">
+          <label for="particleCount">Particles</label>
+          <input id="particleCount" type="range" min="0" max="1.8" value="1" step="0.05">
+        </div>
+        <div class="setting-row">
+          <label for="trailLength">Trail</label>
+          <input id="trailLength" type="range" min="0.2" max="1.8" value="1" step="0.05">
+        </div>
+        <div class="setting-row">
+          <label for="magicIntensity">Magic Intensity</label>
+          <input id="magicIntensity" type="range" min="0.2" max="1.8" value="1" step="0.05">
+        </div>
+        <div class="setting-row">
+          <label for="windStrength">Wind</label>
+          <input id="windStrength" type="range" min="0" max="1.4" value="0.35" step="0.05">
+        </div>
+        <div class="setting-row">
+          <label for="holdDuration">Hold</label>
+          <input id="holdDuration" type="range" min="300" max="1100" value="650" step="50">
+        </div>
+      </aside>
+
+      <section class="export-panel" aria-label="Export">
+        <button id="recordToggle" class="primary-button" type="button">Start Recording</button>
+        <button id="downloadRecording" class="icon-button text-button" type="button" disabled>Download</button>
+        <button id="clearGarden" class="icon-button text-button" type="button">Clear Garden</button>
+      </section>
+
+      <p id="status" class="status-pill" role="status" aria-live="polite">Starting camera</p>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
